@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Pokémon Higher or Lower</title>
+        <link rel="stylesheet" href="./style.css">
+        <script src="./script.js" defer></script>
+    </head>
+
+    <body>
+        <h1>Pokémon Higher or Lower</h1>
+        <p>Guess which Pokémon has the higher stat!</p>
+
+        <h2 id="streak">Streak: 0</h2>
+        <h2 id="question">Loading...</h2>
+
+        <div id="game">
+            <div class="pokemon">
+                <img id="image1">
+                <h3 id="name1"></h3>
+                <button id="choice1" disabled>Choose</button>
+            </div>
+
+            <div class="pokemon">
+                <img id="image2">
+                <h3 id="name2"></h3>
+                <button id="choice2" disabled>Choose</button>
+            </div>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="game-over" hidden>
+            <h2>Game Over!</h2>
+            <input id="player-name" placeholder="Enter your name">
+            <button id="save">Save Score</button>
+            <button id="restart">Play Again</button>
+        </div>
+
+        <h2>Leaderboard</h2>
+        <ol id="leaderboard"></ol>
+    </body>
+</html>
