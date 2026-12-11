@@ -1,0 +1,62 @@
+<html>
+<head>
+    <title>Youssouf's Auto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="Store">
+        <h1>Youssouf's Auto</h1>
+        <p>Shop your favorite luxury cars.</p>
+    </div>
+
+    <!-- Form for adding new cars -->
+        <h2>Add a New car</h2>
+
+        <form id="addProductForm">
+
+            <label for="carName">Vehicle Name</label>
+            <input id="carName" type="text" required>
+
+            <label for="carPrice">Price</label>
+            <input id="carPrice" type="number" min="0" step="0.01" required>
+
+            <label for="carDescription">Description</label>
+            <textarea id="carDescription" required></textarea>
+
+            <label for="carCategory">Category</label>
+            <select id="carCategory" required>
+                <option value="Sedan">Sedan</option>
+                <option value="Sports Car">Sports Car</option>
+                <option value="SUV">SUV</option>
+            </select>
+
+            <label for="carImage">Image URL</label>
+            <input id="carImage" type="url" required>
+
+            <button type="submit">Add Product</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <button id="resetStore">Reset Store</button>
+    </div>
+
+    <h2>Our Inventory</h2>
+
+    <div id="filterDiv"></div>
+
+    <div id="mainDiv">
+        <div id="productDiv"></div>
+
+        <div id="cartContainer">
+            <h2>Your Cart</h2>
+            <div id="cartDiv"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
