@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: darkslategray;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1, h2, h3 {
+    color: navy;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.watchlist-stats,
+.stock-form,
+.stock-filter,
+.stock-card {
+    background-color: white;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+input,
+select,
+textarea {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+}
+
+textarea {
+    width: 90%;
+    height: 80px;
+    display: block;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 18px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(70, 130, 180);
+}
+
+.stock-card p {
+    margin: 8px 0;
+}
+
+.sector-row p {
+    margin: 5px 0;
+}
+
+.sector-bar {
+    color: sea\green;
+    font-size: 24px;
+}
